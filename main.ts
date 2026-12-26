@@ -1,7 +1,6 @@
 // Lists the cumulative bounty posts recorded in POSTS.json after sanity-checking them.
 // Runs on Node 22.18+ using only the standard library; no network access.
-// As of 26/12 the list holds 3 posts, with post 3 added that day.
-
+// As of 26/12 the list holds all 4 posts, with post 4 completing the set that day.
 
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
