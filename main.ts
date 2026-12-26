@@ -1,4 +1,4 @@
-// Lists the bounty posts recorded in POSTS.json after sanity-checking them.
+// Lists the cumulative bounty posts recorded in POSTS.json after sanity-checking them.
 // Runs on Node 22.18+ using only the standard library; no network access.
 
 import { readFileSync } from "node:fs";
