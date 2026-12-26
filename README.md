@@ -27,3 +27,4 @@ is rejected. To check a different list, pass its path as an argument:
 ## Posts
 
 1. https://x.com/yanethbal/status/2136648672633123074
+2. https://x.com/yanethbal/status/2136663991216996412
